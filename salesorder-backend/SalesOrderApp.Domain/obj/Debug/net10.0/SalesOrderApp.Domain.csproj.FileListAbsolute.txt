@@ -1,0 +1,11 @@
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\bin\Debug\net10.0\SalesOrderApp.Domain.deps.json
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\bin\Debug\net10.0\SalesOrderApp.Domain.dll
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\bin\Debug\net10.0\SalesOrderApp.Domain.pdb
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net10.0\SalesOrderApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net10.0\SalesOrderApp.Domain.AssemblyInfoInputs.cache
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net10.0\SalesOrderApp.Domain.AssemblyInfo.cs
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net10.0\SalesOrderApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net10.0\SalesOrderApp.Domain.dll
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net10.0\refint\SalesOrderApp.Domain.dll
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net10.0\SalesOrderApp.Domain.pdb
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net10.0\ref\SalesOrderApp.Domain.dll

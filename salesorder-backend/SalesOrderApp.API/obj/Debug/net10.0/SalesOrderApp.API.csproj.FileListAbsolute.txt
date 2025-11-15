@@ -1,0 +1,8 @@
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.API\obj\Debug\net10.0\SalesOrderApp.API.csproj.AssemblyReference.cache
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.API\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.API\obj\Debug\net10.0\SalesOrderApp.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.API\obj\Debug\net10.0\SalesOrderApp.API.AssemblyInfoInputs.cache
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.API\obj\Debug\net10.0\SalesOrderApp.API.AssemblyInfo.cs
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.API\obj\Debug\net10.0\SalesOrderApp.API.csproj.CoreCompileInputs.cache
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.API\obj\Debug\net10.0\SalesOrderApp.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Avishka\Desktop\SalesOrderApp\SalesOrderApp.API\obj\Debug\net10.0\SalesOrderApp.API.MvcApplicationPartsAssemblyInfo.cache
